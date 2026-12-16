@@ -8,7 +8,7 @@
 
   <title>Flash USDT Sender APK | Flash Softwares</title>
   <meta name="description" content="Visit Flash Softwares for Flash USDT Sender APK information, app features, release details, downloads, updates, and support links.">
-  <meta name="keywords" content="Flash USDT Sender, Flash USDT Sender APK, FlashUSDT, Flash Softwares, Android APK, APK download, app access, access key management, software updates, Telegram support">
+  <meta name="keywords" content="Flash USDT Sender, Flash USDT Sender APK, FlashUSDT APK, Flash Softwares, Android APK download, software release, APK updates, app access, Telegram support">
   <meta name="author" content="Flash Softwares">
   <meta name="publisher" content="Flash Softwares">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -136,6 +136,28 @@
       text-decoration: none; box-shadow: 0 8px 24px rgba(85,214,165,.18);
     }
     .button:hover { filter: brightness(1.08); }
+
+    .download-image { display: inline-flex; align-items: center; justify-content: center; padding: 10px; border-radius: 24px; transition: transform .18s ease, background .18s ease; }
+    .download-image:hover { transform: translateY(-3px); background: rgba(255,255,255,.06); }
+    .play-icon { width: 112px; height: 112px; margin: 0 auto; filter: drop-shadow(0 10px 20px rgba(0,0,0,.28)); }
+    .download-caption { margin: 8px 0 2px; font-weight: 700; }
+    .release-line { margin: 0; color: var(--muted); font-size: .9rem; }
+    .icon-link { display: inline-flex; align-items: center; gap: 9px; padding: 10px 13px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,.035); text-decoration: none; }
+    .icon-link:hover { background: rgba(255,255,255,.09); }
+    .icon-link img { display: block; width: 26px; height: 26px; object-fit: contain; }
+    .icon-link span { color: var(--text); font-weight: 600; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; }
+    .footer-links a { margin: 0; }
+    @media (max-width: 520px) {
+      header { padding-top: 38px; }
+      .links { display: grid; grid-template-columns: 1fr 1fr; }
+      .icon-link { justify-content: flex-start; }
+      .panel { border-radius: 15px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
     .note {
       margin: 18px 0 0; padding: 14px 16px; color: #e7d7a8;
       background: rgba(212,166,65,.09); border: 1px solid rgba(212,166,65,.28);
@@ -176,28 +198,42 @@
 
     <section class="panel download" aria-labelledby="download-title">
       <h2 id="download-title">Download APK</h2>
-      <a href="https://github.com/FreeFlashSoftwares/FlashUSDT/releases/download/v1.0.0/Flash-USDT-debug.apk"
+      <a class="download-image"
+         href="https://github.com/FreeFlashSoftwares/FlashUSDT/releases/download/v1.0.0/Flash-USDT-debug.apk"
          aria-label="Download Flash USDT Sender Android APK">
         <img class="play-icon"
              src="https://png.pngtree.com/png-vector/20230817/ourmid/pngtree-google-play-app-icon-vector-png-image_9183316.png"
-             width="92" height="92" alt="Download APK">
+             width="112" height="112" alt="Download Flash USDT Sender APK">
       </a>
-      <p><a class="button" href="https://github.com/FreeFlashSoftwares/FlashUSDT/releases/download/v1.0.0/Flash-USDT-debug.apk">Download APK</a></p>
+      <p class="download-caption">Tap the icon to download the APK</p>
+      <p class="release-line">Version 1.0.0 · Android APK</p>
       <p class="note">
-        Security notice: This is a direct APK download, not a Google Play listing.
-        Android may ask you to review installation permissions. Only install software
-        you trust. Any claimed USDT transfer or balance must be independently verified
-        on the relevant blockchain; an app screen or screenshot is not proof of an on-chain transaction.
+        This is a direct APK download, not a Google Play listing. Only install apps
+        from sources you trust and review Android permissions before installation.
+        Verify any claimed USDT transfer independently on the relevant blockchain;
+        an app screen or screenshot is not proof of an on-chain transaction.
       </p>
     </section>
 
     <section class="panel" aria-labelledby="links-title">
       <h2 id="links-title">Official Links</h2>
       <nav class="links" aria-label="Official links">
-        <a href="https://flashsoftwares.xyz/" rel="noopener">Website</a>
-        <a href="https://t.me/FreeFlashSoftwares" rel="noopener">Telegram Channel</a>
-        <a href="https://t.me/SheikhOx" rel="noopener">Support</a>
-        <a href="https://github.com/FreeFlashSoftwares/FlashUSDT/releases" rel="noopener">All Releases</a>
+        <a class="icon-link" href="https://flashsoftwares.xyz/" aria-label="Website">
+          <img src="https://api.iconify.design/mdi/web.png?color=%239fc7ff" width="28" height="28" alt="">
+          <span>Website</span>
+        </a>
+        <a class="icon-link" href="https://t.me/FreeFlashSoftwares" aria-label="Telegram Channel">
+          <img src="https://api.iconify.design/simple-icons/telegram.png?color=%239fc7ff" width="28" height="28" alt="">
+          <span>Telegram Channel</span>
+        </a>
+        <a class="icon-link" href="https://t.me/SheikhOx" aria-label="Support">
+          <img src="https://api.iconify.design/mdi/headset.png?color=%239fc7ff" width="28" height="28" alt="">
+          <span>Support</span>
+        </a>
+        <a class="icon-link" href="https://github.com/FreeFlashSoftwares/FlashUSDT/releases" aria-label="All Releases">
+          <img src="https://api.iconify.design/mdi/github.png?color=%239fc7ff" width="28" height="28" alt="">
+          <span>All Releases</span>
+        </a>
       </nav>
     </section>
   </main>
@@ -205,9 +241,9 @@
   <footer>
     <div class="wrap">
       <p>© <span id="year">2026</span> Flash Softwares. All rights reserved.</p>
-      <p>
-        <a href="https://flashsoftwares.xyz/">Website</a> ·
-        <a href="https://t.me/FreeFlashSoftwares">Telegram</a> ·
+      <p class="footer-links">
+        <a href="https://flashsoftwares.xyz/">Website</a>
+        <a href="https://t.me/FreeFlashSoftwares">Telegram</a>
         <a href="https://t.me/SheikhOx">Support</a>
       </p>
     </div>
